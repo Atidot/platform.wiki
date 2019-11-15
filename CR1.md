@@ -104,8 +104,8 @@ lrwxrwxrwx 66 root 13 Nov 23:48 env -> /nix/store/d9s1kq1bnwqgxwcvv4zrc36ysnxg8g
 16:09 barak@berkos:~ $
 ~~~
 * For talking to Docker we may want to use this package: http://hackage.haskell.org/package/docker (or a similar one) instead of "reinventing the wheel" here
-* Repeating the `run_ docker` is tedious in too verbose (am I missing the upside?). why not:
+* Repeating the `run_ docker` is tedious and too verbose (am I missing the upside?). why not:
 ~~~ haskell
 docker :: [Text] -> Sh ()
-docker = run_ $ fromText "docker")
+docker = run_ $ fromText "docker"
 ~~~
