@@ -109,3 +109,4 @@ lrwxrwxrwx 66 root 13 Nov 23:48 env -> /nix/store/d9s1kq1bnwqgxwcvv4zrc36ysnxg8g
 docker :: [Text] -> Sh ()
 docker = run_ $ fromText "docker"
 ~~~
+   - [Original Reference](https://github.com/Atidot/platform/blob/78de7f23b845412e7d9efc1563967c35b117c459/platform-process/src/Platform/Process.hs#L97)
