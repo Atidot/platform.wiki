@@ -123,3 +123,4 @@ docker command args'
         args = [T.toLower . T.pack . show $ command]
             <> args'
 ~~~
+* Also take a look at this - https://twitter.com/importantshock/status/1161037681633177600 and this - https://github.com/kowainik/shellmet
