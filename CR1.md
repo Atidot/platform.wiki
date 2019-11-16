@@ -98,11 +98,12 @@ connect :: Text
 # Specific
 ### Docker integration
 * Don't assume `/usr/bin/docker` is always there. In NixOS for example it's not
+    - [Original Reference](https://github.com/Atidot/platform/blob/78de7f23b845412e7d9efc1563967c35b117c459/platform-process/src/Platform/Process.hs#L98)  
 ~~~ shell
 16:09 barak@berkos:~ $ ls -la /usr/bin
 lrwxrwxrwx 66 root 13 Nov 23:48 env -> /nix/store/d9s1kq1bnwqgxwcvv4zrc36ysnxg8gv7-coreutils-8.30/bin/env
 16:09 barak@berkos:~ $
-~~~
+~~~  
 * For talking to Docker we may want to use this package: http://hackage.haskell.org/package/docker (or a similar one) instead of "reinventing the wheel" here
 * Repeating the `run_ docker` is tedious and too verbose (am I missing the upside?). why not:
    - [Original Reference](https://github.com/Atidot/platform/blob/78de7f23b845412e7d9efc1563967c35b117c459/platform-process/src/Platform/Process.hs#L97)
