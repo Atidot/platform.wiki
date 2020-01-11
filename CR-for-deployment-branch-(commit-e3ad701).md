@@ -3,7 +3,7 @@
 Based on the way you're using string literals it seems like some of them are placeholders. Consider writing `placeholderSecret = "tutorials/MyFirstTutorialSecret"` and `placeholderName = "hello-world"`, this would make it easier to understand which strings are permanent parts of the code and which are temporary. 
 
 ### Booleans in `Deployment` and `DeploymentM`. 
-I notice you're using a lot of booleans in these types and the functions (e.g.. It would help if it was clarified by comments what these mean. If they keep track of whether a computation failed, maybe even define a type like so:
+I notice you're using a lot of booleans in these types, as well as in the functions you've defined here (e.g. in `kiss` and `nsss`). It would help if it was clarified by comments what these mean. If they keep track of whether a computation failed, maybe even define a type like so:
 
 `data DeploymentResult = DeploymentSuccess | DeploymentFailure`.
 
