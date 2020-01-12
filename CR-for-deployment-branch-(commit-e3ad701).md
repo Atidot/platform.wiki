@@ -45,8 +45,6 @@ The functions `getPublicDns` and `getInstanceId` are both called in `Platform.De
 
 ## Comment
 
-Thanks for the great feedback. I addressed it all. I should tell you that I meant for you to comment on my code directly through pull request in github. You can still do that by going to my pull request, and clicking the [files changed](https://github.com/Atidot/platform/pull/1/files) tab, comment my code directly, rather then to prepare a seperate list. If you dont manage it yourself, i I will show you on our conversation on monday. Anyway, I understood your comments and fixed the code accordingly. I prepared a readme for some of the questions you asked, please review it [here](https://github.com/Atidot/platform/blob/deployment/platform-deployment/README.md), now to the point.
-
 * Placeholder strings - done
 * Booleans in deployment/M - done. I removed the booleans completely. It was technical debt because of wrong design assumptions. Originally we thought that it will alert about failures during run and then we will manage that, but it doesn't hold any real meaning because the application creates a terraform file instead of running executable that runs terraform inside. 
 * AMI type signatures - Reformatted all type signatures with more than 2 arguments
